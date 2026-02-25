@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b68a06f922495ed4788fb92fe8d8ffc4, type: 3}
+  m_Name: Intro
+  m_EditorClassIdentifier: 
+  fullText: "At the checkpoint, you are responsible for determining whether each
+    citizen is human or infected. First, you check vital signs by measuring body
+    temperature and heart rate, then compare them with the acceptable limits. Next,
+    you examine the citizen\u2019s appearance for visible symptoms such as red eyes,
+    a runny nose, bite marks, scratches, or bruises. Some signs may be hidden, so
+    you can use a magnifying glass to scan through clothing and inspect different
+    parts of the body. All findings should be compared with the symptom checklist
+    to avoid missing critical clues. Based on the evidence collected, you must decide
+    whether to allow the citizen to enter or deny access. One wrong decision could
+    put everyone inside the checkpoint at risk."
+  lines:
+  - At the checkpoint, you are responsible for determining whether each citizen is
+    human or infected.
+  - First, you check vital signs by measuring body temperature and heart rate, then
+    compare them with the acceptable limits.
+  - "Next, you examine the citizen\u2019s appearance for visible symptoms such as
+    red eyes, a runny nose, bite marks, scratches, or bruises."
+  - Some signs may be hidden, so you can use a magnifying glass to scan through clothing
+    and inspect different parts of the body.
+  - All findings should be compared with the symptom checklist to avoid missing critical
+    clues.
+  - Based on the evidence collected, you must decide whether to allow the citizen
+    to enter or deny access.
+  - One wrong decision could put everyone inside the checkpoint at risk.
